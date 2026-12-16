@@ -407,11 +407,6 @@
       "family": "nouns"
     },
     {
-      "find": "landscape",
-      "replace": "market",
-      "family": "nouns"
-    },
-    {
       "find": "journey",
       "replace": "process",
       "family": "nouns"
